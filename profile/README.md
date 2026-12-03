@@ -14,17 +14,17 @@ no hardware crypto acceleration.
 → [Site](https://cagscalclabs.github.io/lwip-ce/)
 
 **[cryptx](https://github.com/cagscalclabs/cryptx)** — A standard-derived suite of cryptography libraries for the TI-84+ CE graphing calculator.  
-★ 13 &nbsp;•&nbsp; Assembly &nbsp;•&nbsp; updated 5 months ago  
+★ 13 &nbsp;•&nbsp; Assembly &nbsp;•&nbsp; updated 6 months ago  
 → [Site](https://cagscalclabs.github.io/cryptx/)
 
-**[browse](https://github.com/cagscalclabs/browse)** — A text web browser for the TI-84+ CE (initial write by Claude)  
-★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today
+**[http-proxce](https://github.com/cagscalclabs/http-proxce)** — HTTP/HTTPS proxy service with simplification for low resource embedded systems.  
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
 
 **[.github](https://github.com/cagscalclabs/.github)** — No description.  
 ★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated yesterday
 
-**[irce](https://github.com/cagscalclabs/irce)** — A lightweight IRC client for the TI-84+ CE, powered by lwIP-CE.  
-★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated 6 days ago
+**[browse](https://github.com/cagscalclabs/browse)** — A text web browser for the TI-84+ CE (initial write by Claude)  
+★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated yesterday
 <!-- PROJECTS_END -->
 
 ---

@@ -10,7 +10,7 @@ no hardware crypto acceleration.
 
 <!-- PROJECTS_START -->
 **[lwip-ce](https://github.com/cagscalclabs/lwip-ce)** — An IP stack implementation for the TI-84+ CE derived from lwIP code. Implements custom memory management for <60K RAM, assembly optimizations, and a custom lightweight TLS stack engineered for the constraints of the system.  
-★ 29 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today  
+★ 30 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today  
 → [Site](https://cagscalclabs.github.io/lwip-ce/)
 
 **[cryptx](https://github.com/cagscalclabs/cryptx)** — A standard-derived suite of cryptography libraries for the TI-84+ CE graphing calculator.  
@@ -18,13 +18,13 @@ no hardware crypto acceleration.
 → [Site](https://cagscalclabs.github.io/cryptx/)
 
 **[.github](https://github.com/cagscalclabs/.github)** — No description.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated yesterday
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
 
 **[http-proxce](https://github.com/cagscalclabs/http-proxce)** — HTTP/HTTPS proxy service with simplification for low resource embedded systems.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated 5 days ago
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated 6 days ago
 
 **[browse](https://github.com/cagscalclabs/browse)** — A text web browser for the TI-84+ CE (initial write by Claude)  
-★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated 6 days ago
+★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated 1 week ago
 <!-- PROJECTS_END -->
 
 ---

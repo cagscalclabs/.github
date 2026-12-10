@@ -18,10 +18,10 @@ no hardware crypto acceleration.
 → [Site](https://cagscalclabs.github.io/cryptx/)
 
 **[.github](https://github.com/cagscalclabs/.github)** — No description.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated yesterday
 
 **[http-proxce](https://github.com/cagscalclabs/http-proxce)** — HTTP/HTTPS proxy service with simplification for low resource embedded systems.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated 6 days ago
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated 1 week ago
 
 **[browse](https://github.com/cagscalclabs/browse)** — A text web browser for the TI-84+ CE (initial write by Claude)  
 ★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated 1 week ago

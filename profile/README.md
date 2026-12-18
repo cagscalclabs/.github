@@ -18,10 +18,10 @@ no hardware crypto acceleration.
 → [Site](https://cagscalclabs.github.io/cryptx/)
 
 **[shards-ce](https://github.com/cagscalclabs/shards-ce)** — No description.  
-★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated yesterday
+★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today
 
 **[.github](https://github.com/cagscalclabs/.github)** — No description.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated 2 days ago
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
 
 **[http-proxce](https://github.com/cagscalclabs/http-proxce)** — HTTP/HTTPS proxy service with simplification for low resource embedded systems.  
 ★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated 2 weeks ago

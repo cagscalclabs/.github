@@ -17,14 +17,14 @@ no hardware crypto acceleration.
 ★ 13 &nbsp;•&nbsp; Assembly &nbsp;•&nbsp; updated 6 months ago  
 → [Site](https://cagscalclabs.github.io/cryptx/)
 
+**[gcc-ez80](https://github.com/cagscalclabs/gcc-ez80)** — This is an eZ80 backend for gcc. Written by Claude. This started as an experiment to see if it was possible, not an attempt to write a production-grade compiler (yet, it came out not half bad).  
+★ 0 &nbsp;•&nbsp; C++ &nbsp;•&nbsp; updated today
+
 **[shards-ce](https://github.com/cagscalclabs/shards-ce)** — No description.  
 ★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today
 
 **[.github](https://github.com/cagscalclabs/.github)** — No description.  
 ★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
-
-**[http-proxce](https://github.com/cagscalclabs/http-proxce)** — HTTP/HTTPS proxy service with simplification for low resource embedded systems.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated 2 weeks ago
 <!-- PROJECTS_END -->
 
 ---

@@ -17,14 +17,14 @@ no hardware crypto acceleration.
 ★ 13 &nbsp;•&nbsp; Assembly &nbsp;•&nbsp; updated 6 months ago  
 → [Site](https://cagscalclabs.github.io/cryptx/)
 
-**[expance-client](https://github.com/cagscalclabs/expance-client)** — No description.  
-★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today
-
 **[expance-server](https://github.com/cagscalclabs/expance-server)** — No description.  
 ★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
 
-**[gcc-ez80](https://github.com/cagscalclabs/gcc-ez80)** — This is an eZ80 backend for gcc. Written by Claude. This started as an experiment to see if it was possible, not an attempt to write a production-grade compiler (yet, it came out not half bad).  
-★ 0 &nbsp;•&nbsp; GCC Machine Description &nbsp;•&nbsp; updated today
+**[expance-client](https://github.com/cagscalclabs/expance-client)** — No description.  
+★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today
+
+**[.github](https://github.com/cagscalclabs/.github)** — No description.  
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
 <!-- PROJECTS_END -->
 
 ---

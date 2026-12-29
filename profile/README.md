@@ -10,21 +10,21 @@ no hardware crypto acceleration.
 
 <!-- PROJECTS_START -->
 **[lwip-ce](https://github.com/cagscalclabs/lwip-ce)** — An IP stack implementation for the TI-84+ CE derived from lwIP code. Implements custom memory management for <60K RAM, assembly optimizations, and a custom lightweight TLS stack engineered for the constraints of the system.  
-★ 31 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today  
+★ 32 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today  
 → [Site](https://cagscalclabs.github.io/lwip-ce/)
 
 **[cryptx](https://github.com/cagscalclabs/cryptx)** — A standard-derived suite of cryptography libraries for the TI-84+ CE graphing calculator.  
 ★ 13 &nbsp;•&nbsp; Assembly &nbsp;•&nbsp; updated 6 months ago  
 → [Site](https://cagscalclabs.github.io/cryptx/)
 
-**[expance-server](https://github.com/cagscalclabs/expance-server)** — No description.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
-
 **[expance-client](https://github.com/cagscalclabs/expance-client)** — No description.  
 ★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today
 
-**[.github](https://github.com/cagscalclabs/.github)** — No description.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated yesterday
+**[libaice](https://github.com/cagscalclabs/libaice)** — A mostly slopped thin-AI client for the TI-84+ CE. Has constraints guarding use for cheating on exams; insists on being helpful rather than giving answers unless a signed developer key accompanies the training pack.   
+★ 0 &nbsp;•&nbsp; — &nbsp;•&nbsp; updated today
+
+**[expance-server](https://github.com/cagscalclabs/expance-server)** — No description.  
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
 <!-- PROJECTS_END -->
 
 ---

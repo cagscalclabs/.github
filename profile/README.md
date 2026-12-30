@@ -20,10 +20,10 @@ no hardware crypto acceleration.
 **[expance-client](https://github.com/cagscalclabs/expance-client)** — No description.  
 ★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today
 
-**[libaice](https://github.com/cagscalclabs/libaice)** — A mostly slopped thin-AI client for the TI-84+ CE. Has constraints guarding use for cheating on exams; insists on being helpful rather than giving answers unless a signed developer key accompanies the training pack.   
-★ 0 &nbsp;•&nbsp; — &nbsp;•&nbsp; updated today
-
 **[expance-server](https://github.com/cagscalclabs/expance-server)** — No description.  
+★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
+
+**[libaice](https://github.com/cagscalclabs/libaice)** — A mostly slopped thin inference engine for the TI-84+ CE. Hardcoded anti-cheat constraints prevent the model from just "giving an answer" to schoolbook questions, and instead logic the user through figuring things out themselves. Developer training packs can relax these constraints via code-signed capabilities (see Readme).  
 ★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
 <!-- PROJECTS_END -->
 

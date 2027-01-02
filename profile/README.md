@@ -17,15 +17,15 @@ no hardware crypto acceleration.
 ★ 13 &nbsp;•&nbsp; Assembly &nbsp;•&nbsp; updated 6 months ago  
 → [Site](https://cagscalclabs.github.io/cryptx/)
 
-**[libaice](https://github.com/cagscalclabs/libaice)** — A mostly slopped thin inference engine for the TI-84+ CE. Hardcoded anti-cheat constraints prevent the model from just "giving an answer" to schoolbook questions, and instead logic the user through figuring things out themselves. Developer training packs can relax these constraints via code-signed capabilities (see Readme).  
+**[libaice](https://github.com/cagscalclabs/libaice)** — A mostly slopped neuro-symbolic inference engine for the TI-84+ CE.  
 ★ 2 &nbsp;•&nbsp; Jupyter Notebook &nbsp;•&nbsp; updated today  
 → [Site](https://cagscalclabs.github.io/libaice/)
 
 **[expance-server](https://github.com/cagscalclabs/expance-server)** — No description.  
 ★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated today
 
-**[.github](https://github.com/cagscalclabs/.github)** — No description.  
-★ 0 &nbsp;•&nbsp; Python &nbsp;•&nbsp; updated yesterday
+**[expance-client](https://github.com/cagscalclabs/expance-client)** — No description.  
+★ 0 &nbsp;•&nbsp; C &nbsp;•&nbsp; updated today
 <!-- PROJECTS_END -->
 
 ---
